@@ -1,0 +1,9 @@
+{
+  "name": "btc-sunset-predictor",
+  "version": "2.2.1",
+  "description": "BTC 15-minute predictor (desktop edition, runs on your computer)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22" },
+  "private": true
+}
